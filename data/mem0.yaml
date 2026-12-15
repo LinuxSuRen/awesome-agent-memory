@@ -1,0 +1,6 @@
+name: Mem0
+link: https://github.com/mem0ai/mem0
+kind: Agent SDK
+creator: mem0ai
+desc: 最常用的 agent 记忆层，可插拔向量与图存储
+lang: Python

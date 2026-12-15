@@ -1,0 +1,6 @@
+name: LongMemEval
+link: https://github.com/xiaowu0162/LongMemEval
+kind: Benchmark
+creator: xiaowu0162
+desc: 长程交互记忆基准（ICLR 2025），记忆类论文常用
+lang: Python

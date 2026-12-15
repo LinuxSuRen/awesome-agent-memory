@@ -1,0 +1,6 @@
+name: TencentDB Agent Memory
+link: https://github.com/TencentCloud/TencentDB-Agent-Memory
+kind: Memory Server
+creator: TencentCloud
+desc: 团队级记忆中心，对话、文档与代码统一入库
+lang: TypeScript

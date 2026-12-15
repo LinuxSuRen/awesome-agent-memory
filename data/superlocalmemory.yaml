@@ -1,0 +1,6 @@
+name: SuperLocalMemory
+link: https://github.com/qualixar/superlocalmemory
+kind: MCP Server
+creator: qualixar
+desc: 本地持久记忆 MCP，配套多编辑器插件
+lang: Python

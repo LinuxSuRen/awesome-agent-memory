@@ -1,0 +1,6 @@
+name: A-MEM
+link: https://github.com/agiresearch/A-mem
+kind: Research
+creator: agiresearch
+desc: 让 agent 自组织记忆网络，Zettelkasten 式关联
+lang: Python

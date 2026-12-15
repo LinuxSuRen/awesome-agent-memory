@@ -1,0 +1,6 @@
+name: MCP Memory Service
+link: https://github.com/doobidoo/mcp-memory-service
+kind: MCP Server
+creator: doobidoo
+desc: 持久记忆 MCP 服务，兼容 LangGraph、CrewAI、AutoGen
+lang: Python

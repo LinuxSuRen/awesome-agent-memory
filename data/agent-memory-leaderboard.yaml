@@ -1,0 +1,6 @@
+name: Agent Memory Leaderboard
+link: https://github.com/AML-memory/agent-memory-leaderboard
+kind: Benchmark
+creator: AML-memory
+desc: 记忆系统排行榜与可复现实验
+lang: Python

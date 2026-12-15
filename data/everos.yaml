@@ -1,0 +1,6 @@
+name: EverOS
+link: https://github.com/EverMind-AI/EverOS
+kind: Agent SDK
+creator: EverMind-AI
+desc: 本地优先、Markdown 原生的可移植记忆层
+lang: Python

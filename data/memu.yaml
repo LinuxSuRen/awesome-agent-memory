@@ -1,0 +1,6 @@
+name: memU
+link: https://github.com/NevaMind-AI/memU
+kind: Agent SDK
+creator: NevaMind-AI
+desc: 跨 agent 复用的个人记忆
+lang: Python

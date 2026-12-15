@@ -1,0 +1,6 @@
+name: Mnemos MCP
+link: https://github.com/Riley-Coyote/mnemos-mcp
+kind: MCP Server
+creator: Riley-Coyote
+desc: 给 agent 自身连续性的 MCP 记忆服务
+lang: Python

@@ -1,0 +1,6 @@
+name: AI-Memory
+link: https://github.com/akitaonrails/ai-memory
+kind: Coding Agent
+creator: akitaonrails
+desc: 编码 CLI 的长期记忆，并在不同 agent 之间交接
+lang: Rust

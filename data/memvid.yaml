@@ -1,0 +1,6 @@
+name: Memvid
+link: https://github.com/memvid/memvid
+kind: Agent SDK
+creator: memvid
+desc: 单文件、无服务器的记忆层，替代复杂 RAG 管线
+lang: Rust

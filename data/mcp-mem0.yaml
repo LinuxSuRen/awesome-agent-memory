@@ -1,0 +1,6 @@
+name: mcp-mem0
+link: https://github.com/coleam00/mcp-mem0
+kind: MCP Server
+creator: coleam00
+desc: 用 Mem0 做长期记忆的 MCP 服务，也可当模板
+lang: Python

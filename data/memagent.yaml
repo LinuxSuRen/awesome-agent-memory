@@ -1,0 +1,6 @@
+name: MemAgent
+link: https://github.com/BytedTsinghua-SIA/MemAgent
+kind: Research
+creator: BytedTsinghua-SIA
+desc: 可外推到 350 万 token 的记忆 agent 框架
+lang: Python

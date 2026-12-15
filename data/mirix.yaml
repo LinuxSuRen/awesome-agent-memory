@@ -1,0 +1,6 @@
+name: MIRIX
+link: https://github.com/Mirix-AI/MIRIX
+kind: Memory Server
+creator: Mirix-AI
+desc: 多模态记忆系统，支持屏幕活动追踪与问答
+lang: Python

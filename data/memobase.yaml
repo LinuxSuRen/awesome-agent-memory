@@ -1,0 +1,6 @@
+name: Memobase
+link: https://github.com/memodb-io/memobase
+kind: Agent SDK
+creator: memodb-io
+desc: 面向用户画像的长期记忆，偏聊天类应用
+lang: Python

@@ -1,0 +1,6 @@
+name: HaluMem
+link: https://github.com/MemTensor/HaluMem
+kind: Benchmark
+creator: MemTensor
+desc: 首个操作级记忆幻觉评测基准
+lang: Python

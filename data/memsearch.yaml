@@ -1,0 +1,6 @@
+name: Memsearch
+link: https://github.com/zilliztech/memsearch
+kind: Coding Agent
+creator: zilliztech
+desc: 面向 Claude Code、Codex、DSH 的统一记忆层
+lang: Python

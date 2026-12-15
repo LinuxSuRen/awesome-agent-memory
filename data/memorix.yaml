@@ -1,0 +1,6 @@
+name: Memorix
+link: https://github.com/AVIDS2/memorix
+kind: Coding Agent
+creator: AVIDS2
+desc: 通过 MCP 提供跨 agent 的共享记忆层
+lang: TypeScript

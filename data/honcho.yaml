@@ -1,0 +1,6 @@
+name: Honcho
+link: https://github.com/plastic-labs/honcho
+kind: Agent SDK
+creator: plastic-labs
+desc: 构建有状态 agent 的记忆库，支持用户建模
+lang: Python

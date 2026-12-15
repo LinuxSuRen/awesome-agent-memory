@@ -1,0 +1,6 @@
+name: GoodAI LTM Benchmark
+link: https://github.com/GoodAI/goodai-ltm-benchmark
+kind: Benchmark
+creator: GoodAI
+desc: 长程记忆与持续学习能力基准库
+lang: HTML

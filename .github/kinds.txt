@@ -1,0 +1,8 @@
+# kind 白名单：README.tpl 的 $icons / $descs 与 data/*.yaml 的 kind 必须与这里一致
+Agent SDK
+Benchmark
+Coding Agent
+MCP Server
+Memory Server
+Research
+Resource

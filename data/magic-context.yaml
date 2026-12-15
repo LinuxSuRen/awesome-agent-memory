@@ -1,0 +1,6 @@
+name: Magic Context
+link: https://github.com/cortexkit/magic-context
+kind: Coding Agent
+creator: cortexkit
+desc: 自管理上下文的编码 agent 记忆系统
+lang: TypeScript

@@ -1,0 +1,6 @@
+name: Dense-Mem
+link: https://github.com/markhuangai/dense-mem
+kind: Memory Server
+creator: markhuangai
+desc: 自托管 MCP 记忆服务：证据溯源、冲突检测、pgvector
+lang: Go

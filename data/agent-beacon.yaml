@@ -1,0 +1,6 @@
+name: Agent Beacon
+link: https://github.com/Asymptote-Labs/agent-beacon
+kind: Coding Agent
+creator: Asymptote-Labs
+desc: 跨 harness 自我改进的记忆层
+lang: Go

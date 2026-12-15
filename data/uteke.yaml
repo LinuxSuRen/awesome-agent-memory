@@ -1,0 +1,6 @@
+name: Uteke
+link: https://github.com/codecoradev/uteke
+kind: Coding Agent
+creator: codecoradev
+desc: 离线单二进制 MCP 记忆，公开 LongMemEval 跑分
+lang: Rust

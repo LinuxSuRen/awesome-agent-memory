@@ -1,0 +1,6 @@
+name: Beads
+link: https://github.com/gastownhall/beads
+kind: Coding Agent
+creator: gastownhall
+desc: 把任务、决策与进度持久化，给编码 agent 升级记忆
+lang: Go

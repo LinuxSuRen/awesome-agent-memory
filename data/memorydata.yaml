@@ -1,0 +1,6 @@
+name: MemoryData
+link: https://github.com/OpenDataBox/MemoryData
+kind: Benchmark
+creator: OpenDataBox
+desc: 统一的记忆增强 agent 评测套件
+lang: Python

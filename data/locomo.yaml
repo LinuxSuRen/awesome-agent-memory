@@ -1,0 +1,6 @@
+name: LoCoMo
+link: https://github.com/snap-research/locomo
+kind: Benchmark
+creator: snap-research
+desc: 长对话记忆评测数据集，记忆系统论文标配
+lang: Python

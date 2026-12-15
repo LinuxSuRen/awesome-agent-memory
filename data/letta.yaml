@@ -1,0 +1,5 @@
+name: Letta
+link: https://github.com/letta-ai/letta
+kind: Agent SDK
+creator: letta-ai
+desc: 有状态 agent 平台，MemGPT 后继，记忆可自学习

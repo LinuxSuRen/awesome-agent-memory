@@ -1,0 +1,6 @@
+name: Nocturne Memory
+link: https://github.com/Dataojitori/nocturne_memory
+kind: MCP Server
+creator: Dataojitori
+desc: 可回滚、可视化的长期记忆 MCP 服务
+lang: Python

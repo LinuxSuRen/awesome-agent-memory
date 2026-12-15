@@ -1,0 +1,6 @@
+name: Memory Bank MCP
+link: https://github.com/alioshr/memory-bank-mcp
+kind: MCP Server
+creator: alioshr
+desc: 远程管理 Memory Bank 项目记忆的 MCP 实现
+lang: TypeScript

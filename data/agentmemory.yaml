@@ -1,0 +1,6 @@
+name: AgentMemory
+link: https://github.com/rohitg00/agentmemory
+kind: Coding Agent
+creator: rohitg00
+desc: 面向编码 agent 的持久记忆，主打真实基准效果
+lang: TypeScript

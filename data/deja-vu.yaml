@@ -1,0 +1,6 @@
+name: Deja Vu
+link: https://github.com/vshulcz/deja-vu
+kind: Coding Agent
+creator: vshulcz
+desc: 零云端，索引本地会话日志，覆盖 53 个编码 agent
+lang: Go

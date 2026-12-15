@@ -1,0 +1,6 @@
+name: LocalRecall
+link: https://github.com/mudler/LocalRecall
+kind: Memory Server
+creator: mudler
+desc: 100% 本地的记忆层与知识库，自带 WebUI
+lang: Go

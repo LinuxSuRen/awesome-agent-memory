@@ -1,0 +1,6 @@
+name: LongMemory
+link: https://github.com/CaviraOSS/LongMemory
+kind: Coding Agent
+creator: CaviraOSS
+desc: 本地持久记忆存储，覆盖 Claude Desktop、Copilot、Codex
+lang: TypeScript

@@ -1,0 +1,6 @@
+name: Memori
+link: https://github.com/MemoriLabs/Memori
+kind: Agent SDK
+creator: MemoriLabs
+desc: agent 原生的记忆基础设施，与具体 LLM 无关
+lang: Python

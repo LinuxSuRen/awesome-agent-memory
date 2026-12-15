@@ -1,0 +1,6 @@
+name: LoCoMo Refined
+link: https://github.com/mem-eval-suite/LoCoMo_refined
+kind: Benchmark
+creator: mem-eval-suite
+desc: 用更严格的 LLM 判定校准 LoCoMo
+lang: Python

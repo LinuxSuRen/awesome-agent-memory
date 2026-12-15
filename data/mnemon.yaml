@@ -1,0 +1,6 @@
+name: Mnemon
+link: https://github.com/mnemon-dev/mnemon
+kind: Coding Agent
+creator: mnemon-dev
+desc: LLM 监督的图结构长期记忆，单二进制部署
+lang: Go

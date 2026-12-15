@@ -1,0 +1,6 @@
+name: MemMachine
+link: https://github.com/MemMachine/MemMachine
+kind: Agent SDK
+creator: MemMachine
+desc: 通用、可扩展、可互操作的记忆层
+lang: Python

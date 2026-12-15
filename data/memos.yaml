@@ -1,0 +1,6 @@
+name: MemOS
+link: https://github.com/MemTensor/MemOS
+kind: Agent SDK
+creator: MemTensor
+desc: 自演化记忆操作系统，超持久记忆与混合检索
+lang: TypeScript

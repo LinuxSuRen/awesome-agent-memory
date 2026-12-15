@@ -1,0 +1,6 @@
+name: Obsidian Second Brain
+link: https://github.com/eugeniughelbur/obsidian-second-brain
+kind: Coding Agent
+creator: eugeniughelbur
+desc: 以 Obsidian 笔记库为记忆，供多个编码 agent 读写
+lang: Python

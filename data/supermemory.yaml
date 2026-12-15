@@ -1,0 +1,6 @@
+name: Supermemory
+link: https://github.com/supermemoryai/supermemory
+kind: Agent SDK
+creator: supermemoryai
+desc: 记忆与上下文引擎，支持完全本地运行
+lang: TypeScript

@@ -1,0 +1,6 @@
+name: Claude-Mem
+link: https://github.com/thedotmack/claude-mem
+kind: Coding Agent
+creator: thedotmack
+desc: 自动捕获并压缩编码会话，跨会话恢复上下文
+lang: TypeScript

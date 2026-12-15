@@ -1,0 +1,6 @@
+name: Memory Bench Registry
+link: https://github.com/Fengzdadi/memory-bench-registry
+kind: Benchmark
+creator: Fengzdadi
+desc: 记忆基准的结构化登记表，字段可溯源
+lang: HTML

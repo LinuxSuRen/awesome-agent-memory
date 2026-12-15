@@ -1,0 +1,6 @@
+name: Cognee
+link: https://github.com/topoteretes/cognee
+kind: Agent SDK
+creator: topoteretes
+desc: 开源 agent 记忆 SDK，图与向量混合检索
+lang: Python

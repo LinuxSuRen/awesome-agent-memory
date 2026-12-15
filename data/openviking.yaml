@@ -1,0 +1,6 @@
+name: OpenViking
+link: https://github.com/volcengine/OpenViking
+kind: Agent SDK
+creator: volcengine
+desc: 面向 agent 的自演化上下文数据库，统一记忆、RAG 与技能
+lang: Python

@@ -1,0 +1,6 @@
+name: LangMem
+link: https://github.com/langchain-ai/langmem
+kind: Agent SDK
+creator: langchain-ai
+desc: LangChain 官方记忆原语：抽取、存储与检索
+lang: Python

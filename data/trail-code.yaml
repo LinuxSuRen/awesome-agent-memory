@@ -1,0 +1,6 @@
+name: Trail-Code
+link: https://github.com/trailhq/Trail-Code
+kind: Coding Agent
+creator: trailhq
+desc: 团队共享记忆，多个编码 agent 共用一张代码地图
+lang: TypeScript

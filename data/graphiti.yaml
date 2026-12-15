@@ -1,0 +1,6 @@
+name: Graphiti
+link: https://github.com/getzep/graphiti
+kind: Agent SDK
+creator: getzep
+desc: 为 agent 构建实时、可增量更新的时序知识图谱
+lang: Python

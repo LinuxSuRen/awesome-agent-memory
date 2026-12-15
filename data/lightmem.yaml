@@ -1,0 +1,6 @@
+name: LightMem
+link: https://github.com/zjunlp/LightMem
+kind: Research
+creator: zjunlp
+desc: 轻量高效的记忆增强生成（ICLR 2026）
+lang: Python

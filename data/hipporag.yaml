@@ -1,0 +1,6 @@
+name: HippoRAG
+link: https://github.com/OSU-NLP-Group/HippoRAG
+kind: Research
+creator: OSU-NLP-Group
+desc: 受海马体启发的长时记忆 RAG 框架（NeurIPS 2024）
+lang: Python

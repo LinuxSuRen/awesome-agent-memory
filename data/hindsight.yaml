@@ -1,0 +1,6 @@
+name: Hindsight
+link: https://github.com/hindsightai/hindsight
+kind: Memory Server
+creator: hindsightai
+desc: 会从经验中学习的 agent 记忆系统
+lang: Python

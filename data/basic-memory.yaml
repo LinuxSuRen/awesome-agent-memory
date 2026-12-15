@@ -1,0 +1,6 @@
+name: Basic Memory
+link: https://github.com/basicmachines-co/basic-memory
+kind: MCP Server
+creator: basicmachines-co
+desc: 以本地 Markdown 为记忆的 MCP 服务，Obsidian 友好
+lang: Python

@@ -1,0 +1,6 @@
+name: MCP Reference Servers
+link: https://github.com/modelcontextprotocol/servers
+kind: MCP Server
+creator: modelcontextprotocol
+desc: MCP 官方参考实现，含知识图谱记忆服务器
+lang: TypeScript

@@ -1,0 +1,6 @@
+name: Engram
+link: https://github.com/Gentleman-Programming/engram
+kind: Coding Agent
+creator: Gentleman-Programming
+desc: 单二进制、SQLite、FTS5 的 agent 无关持久记忆
+lang: Go

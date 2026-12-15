@@ -1,0 +1,6 @@
+name: OKF Agent Memory
+link: https://github.com/okf-memory/okf-agent-memory
+kind: Coding Agent
+creator: okf-memory
+desc: Git 原生、内存内检索的编码 agent 记忆
+lang: Go

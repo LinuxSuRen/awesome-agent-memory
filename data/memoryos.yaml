@@ -1,0 +1,6 @@
+name: MemoryOS
+link: https://github.com/BAI-LAB/MemoryOS
+kind: Research
+creator: BAI-LAB
+desc: 个性化 agent 的记忆操作系统（EMNLP 2025 Oral）
+lang: Python
