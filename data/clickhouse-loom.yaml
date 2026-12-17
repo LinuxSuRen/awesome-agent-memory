@@ -1,0 +1,6 @@
+name: ClickHouse Loom
+link: https://github.com/ClickHouse/loom
+kind: Coding Agent
+creator: ClickHouse
+desc: 团队编码 agent 共享的自托管记忆服务器，记忆关联代码，代码变更时标记
+lang: Python
