@@ -1,0 +1,5 @@
+name: QuoteMem
+link: https://github.com/QuoteMem/QuoteMem
+kind: Memory Server
+creator: QuoteMem
+desc: 为智能体保存跨会话记忆，保留原话和修改前的版本
